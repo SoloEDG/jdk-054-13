@@ -1,2 +1,2 @@
-export { vegetationResistance } from "./model/resistance";
+export { vegetationResistance, coverFactor } from "./model/resistance";
 export { VegetationPanel } from "./ui/VegetationPanel";

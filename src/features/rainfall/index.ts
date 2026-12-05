@@ -1,2 +1,2 @@
-export { addRain } from "./model/rain";
 export { RainfallPanel } from "./ui/RainfallPanel";
+export { rainDescription, rainfallMillimeters } from "./lib/intensity";

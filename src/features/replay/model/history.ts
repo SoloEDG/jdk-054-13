@@ -1,8 +1,10 @@
-import type { Landscape } from "../../../shared/document";
-import { copyLandscape } from "../../../shared/grid";
-export function appendFrame(frames: Landscape[], state: Landscape) {
-  return [...frames, copyLandscape(state)].slice(-601);
+import type { Twin } from "../../../shared/document";
+import { cloneTwin } from "../../strata/model/initial";
+
+export function appendFrame(frames: Twin[], state: Twin) {
+  return [...frames, cloneTwin(state)].slice(-900);
 }
-export function replayFrame(frames: Landscape[], index: number) {
+
+export function replayFrame(frames: Twin[], index: number) {
   return frames[Math.max(0, Math.min(frames.length - 1, index))];
 }

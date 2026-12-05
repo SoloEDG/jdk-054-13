@@ -12,6 +12,7 @@ export function RainfallPanel({
       <h2>
         降雨控制 <span>{rainDescription(weather.rain)}</span>
       </h2>
+      <p className="hint">同一场雨同时落在 A、B 两坡；雨滴落在悬空顶板上，不会渗到板下空腔。</p>
       <label>
         降雨强度 <output>{rainfallMillimeters(weather.rain)} mm/h</output>
         <input
